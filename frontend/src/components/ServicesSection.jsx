@@ -1,13 +1,10 @@
-import React, { Suspense } from 'react';
+import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Card, CardContent } from './ui/card';
 import { Badge } from './ui/badge';
 import { motion } from 'framer-motion';
 import { Code, Bot, Palette, Settings, Shield, TrendingUp } from 'lucide-react';
 import { mockServices } from '../mock';
-
-// Lazy load Spline component
-const Spline = React.lazy(() => import('@splinetool/react-spline'));
 
 const iconMap = {
   Code,
