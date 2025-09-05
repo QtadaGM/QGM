@@ -68,18 +68,13 @@ export const ServicesSection = () => {
                       {t(`services.${service.key}.description`)}
                     </p>
 
-                    {/* 3D Model Container */}
-                    <div className="h-48 mb-6 bg-gradient-to-br from-gray-50 to-red-50 rounded-xl overflow-hidden relative">
-                      <Suspense fallback={
-                        <div className="w-full h-full flex items-center justify-center">
-                          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-red-600"></div>
-                        </div>
-                      }>
-                        <Spline 
-                          scene={service.splineUrl}
-                          style={{ width: '100%', height: '100%' }}
-                        />
-                      </Suspense>
+                    {/* 3D Model Placeholder Container */}
+                    <div className="h-48 mb-6 bg-gradient-to-br from-gray-50 to-red-50 rounded-xl overflow-hidden relative flex items-center justify-center">
+                      <div className="text-center">
+                        <IconComponent className="h-16 w-16 text-red-600 mx-auto mb-2" />
+                        <p className="text-sm text-gray-600 font-medium">3D Interactive Model</p>
+                        <p className="text-xs text-gray-500">Coming Soon</p>
+                      </div>
                     </div>
 
                     <div className="flex flex-wrap gap-2">
